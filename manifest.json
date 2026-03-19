@@ -1,0 +1,13 @@
+{
+    "display_name": "Reproductive System",
+    "loading_order": 10,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Delidgi",
+    "version": "1.7.6",
+    "homePage": "https://github.com/delidgi/Pregnancy-and-menstruation",
+    "source": "https://github.com/delidgi/Pregnancy-and-menstruation",
+    "auto_update": true
+}
